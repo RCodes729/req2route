@@ -2,7 +2,7 @@
 
 **Goal:** submit-ready by **Sun 22 Nov**, with **Mon 23 Nov** as buffer.
 
-**Status (Mon 16 Nov, evening):** all build features below are done and tested (v0.2.0). What remains is testing on Windows with real sites, the report, and the demo.
+**Status (final):** v1.0.0 was released on 20 Nov 2026 (helper hardening, ACL wildcard errors). After the release, PR #10 (RTT ledger, TLS/TCP handshake packet sizes, clear refused-connection error) and PR #11 (connections keyed by connection ID + server IP, tighter ledger verdict, empty hosts dropped) landed and are tagged v1.0.1. The report is written. Tests: 64 JS, 50 Python, all passing.
 **Rule:** the starter repo is the core. Each person adds 1–2 features, nothing more. Feature freeze is **Fri 20 Nov, 11 pm**.
 
 Status key: ✅ already done · ⬜ to do · ✂️ cut (only if everything else is finished)
@@ -40,7 +40,7 @@ Daily check-in (10 min, WhatsApp is fine): what I merged yesterday, what I'm mer
 - ✅ Group requests by connection ID → shows HTTP/2 multiplexing (many requests, one TCP connection)
 - ✅ "Test this host" button: runs helper DNS on the selected request's host and shows **Observed vs Tested** side by side
 - ✅ Extension icons (16/48/128)
-- ⬜ Merge PRs every evening; keep `main` working
+- ✅ Merge PRs every evening; keep `main` working
 
 ### Huzaifa Maqbool: Transport
 - ✅ Sliding-window simulator: **Go-Back-N vs Selective Repeat** with a lost segment (new `lib/window.js` + card + tests)
@@ -56,8 +56,8 @@ Daily check-in (10 min, WhatsApp is fine): what I merged yesterday, what I'm mer
 - ✅ `/resolvers` endpoint: same name via system vs 1.1.1.1 vs 8.8.8.8 timing (hand-built DNS packets over UDP/53, no dependencies)
 
 ### Pirzada Ali Shah Mardan: Report, demo, UI
-- ⬜ Report from day 1 (structure below), filled in as features land
-- ⬜ UI polish: empty/error states, dark mode check, consistent badges
+- ✅ Report from day 1 (structure below), filled in as features land
+- ✅ UI polish: empty/error states, dark mode check, consistent badges
 - ⬜ Demo script + 5–7 min recording on Sun
 - ✂️ VLAN broadcast sandbox (only if report and UI are done by Thu)
 
