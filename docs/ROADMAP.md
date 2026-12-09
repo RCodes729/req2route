@@ -2,7 +2,7 @@
 
 **Goal:** submit-ready by **Sun 22 Nov**, with **Mon 23 Nov** as buffer.
 
-**Status (final):** v1.0.0 was released on 20 Nov 2026 (helper hardening, ACL wildcard errors). After the release, PR #10 (RTT ledger, TLS/TCP handshake packet sizes, clear refused-connection error) and PR #11 (connections keyed by connection ID + server IP, tighter ledger verdict, empty hosts dropped) landed and are tagged v1.0.1. The report is written. Tests: 64 JS, 50 Python, all passing.
+**Status (final):** v1.0.0 was released on 20 Nov 2026 (helper hardening, ACL wildcard errors). After the release, PR #10 (RTT ledger, TLS/TCP handshake packet sizes, clear refused-connection error) and PR #11 (connections keyed by connection ID + server IP, tighter ledger verdict, empty hosts dropped) landed and are tagged v1.0.1. The report is written. Tests: 64 JS, 50 Python, all passing. The helper was tested on Windows 11 (all endpoints, including the ARP read).
 **Rule:** the starter repo is the core. Each person adds 1–2 features, nothing more. Feature freeze is **Fri 20 Nov, 11 pm**.
 
 Status key: ✅ already done · ⬜ to do · ✂️ cut (only if everything else is finished)
@@ -51,7 +51,7 @@ Daily check-in (10 min, WhatsApp is fine): what I merged yesterday, what I'm mer
 - ✅ VLSM planner: department host counts → allocated subnets (new `lib/vlsm.js` + tests)
 
 ### M Hassan: Helper
-- ⬜ Test every endpoint on **Windows** (especially `arp -a` parsing); fix what breaks
+- ✅ Test every endpoint on **Windows** (especially `arp -a` parsing); fix what breaks
 - ✅ `start-helper.bat` + one-page setup guide in `docs/SETUP.md`
 - ✅ `/resolvers` endpoint: same name via system vs 1.1.1.1 vs 8.8.8.8 timing (hand-built DNS packets over UDP/53, no dependencies)
 
